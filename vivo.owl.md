@@ -1,7 +1,7 @@
 Annotation properties, Classes, Datatype properties, Object properties
 
 
-| Type                  | IRI                                                                     | Label (if any)                                                       | 
+| Type                  | IRI                                                                     | Label                                                       | 
 |--------------------|-----------------------------------------------------------------------|---------------------------------------------------------| 
 | AnnotationProperty | http://aims.fao.org/aos/geopolitical.owl#sourceCreator                |                                                         | 
 | AnnotationProperty | http://aims.fao.org/aos/geopolitical.owl#sourceIdentifier             |                                                         | 
